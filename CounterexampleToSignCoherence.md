@@ -52,13 +52,13 @@ End quote from claude.
 
 I clarified that we wanted a quiver that is monotone on the mutable part, and claude ran some experiments and could not find an answer. Claude wrote a prompt for astra
 
-[Astra Prompt](https://github.com/Phylliida/quiver/blob/main/docs/sign-coherence/PROVER-PROMPT-ESC.md)
+[Astra Prompt]([https://github.com/Phylliida/quiver-writeups/blob/main/PROVER-PROMPT-ESC.md)
 
 Which I forwarded to a long lived Astra 6.2 XHigh instance I have in my custom harness, connectome min (it's nothing special, the context was fairly short).
 
 Astra thought for a bit and generated the following:
 
-[Astra Response](https://github.com/Phylliida/quiver/blob/main/docs/sign-coherence/prover-prompt-esc-response.txt)
+[Astra Response](https://github.com/Phylliida/quiver-writeups/blob/main/prover-prompt-esc-response.txt)
 
 Claude and Scott Neville and I (Danielle Ensign) checked this and it appears to be a counterexample.
 
