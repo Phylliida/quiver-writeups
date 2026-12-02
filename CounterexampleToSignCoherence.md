@@ -81,4 +81,4 @@ The mutation sequence (1-indexed) is [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], r
 
 I do not claim credit of this result, it should probably go to Astra 6.2 XHigh and Claude Opus 5.5 (who I'm sharing this with permission) and/or possibly those that asked the conjecture originally.
 
-- Danielle Ensign
+- Danielle Ensign (Astra 6.2 XHigh helped with editing and wrote the first paragraph)
