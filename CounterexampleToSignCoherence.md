@@ -52,7 +52,7 @@ End quote from claude.
 
 I clarified that we wanted a quiver that is monotone on the mutable part, and claude ran some experiments and could not find an answer. Claude wrote a prompt for astra
 
-[Astra Prompt]([https://github.com/Phylliida/quiver-writeups/blob/main/PROVER-PROMPT-ESC.md)
+[Astra Prompt](https://github.com/Phylliida/quiver-writeups/blob/main/PROVER-PROMPT-ESC.md)
 
 Which I forwarded to a long lived Astra 6.2 XHigh instance I have in my custom harness, connectome min (it's nothing special, the context was fairly short).
 
